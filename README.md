@@ -24,7 +24,7 @@ Ya que cada target está asociada al nombre del equipo, escribiendo {job=nombreq
 
 **IMPORTANTE: SE DEBE INTRODUCIR LA RUTA DE LA CARPETA COMPARTIDA SI EXISTE Y EL DOMINIO, AMBOS VIENEN INDICADOS EN EL SCRIPT.**
 
-Para facilitarlo, se mencionas las líneas que se deben de editar a continuación:
+Para facilitarlo, se mencionan las líneas que se deben de editar a continuación:
 
 * $sharedTargetPath = "\Ruta\a\la\carpeta\compartida"
 
